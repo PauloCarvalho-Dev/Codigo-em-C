@@ -8,9 +8,7 @@ setlocale(LC_ALL, "portuguese");
 	
 printf("\n****************************************************************************************");
 printf("\n* Aluno: Paulo Eduardo Jesus de Carvalho - RA: 0026357                                 *");
-printf("\n* Programa PEJ-33 - Um estudante está aprendendo sobre números primos e quer           *");
-printf("\n* automatizar a verificação. O programa deve receber um número e informar se ele é     *");
-printf("\n* primo utilizando for.                                                                *");
+printf("\n* Programa PEJ-34 - Verificar se um número é primo                                     *");
 printf("\n****************************************************************************************\n\n");
 
 int i, num, primo=1;

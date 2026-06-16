@@ -8,9 +8,7 @@ setlocale(LC_ALL, "portuguese");
 	
 printf("\n****************************************************************************************");
 printf("\n* Aluno: Paulo Eduardo Jesus de Carvalho - RA: 0026357                                 *");
-printf("\n* Programa PEJ-27 - Um estudante está treinando matemática e deseja vizualisar         *");
-printf("\n* rapidamente a tabuada de um número. O programa deve receber um número digitado pelo  *");
-printf("\n* usuário e mostrar sua tabuada de 1 a 10 usando for.                                  *");
+printf("\n* Programa PEJ-27 - Tabuada de um número                                               *");
 printf("\n****************************************************************************************\n\n");
 
 int i, num;

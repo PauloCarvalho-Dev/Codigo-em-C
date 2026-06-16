@@ -8,8 +8,7 @@ setlocale(LC_ALL, "portuguese");
 	
 printf("\n*****************************************************************************************");
 printf("\n* Aluno: Paulo Eduardo Jesus de Carvalho - RA: 0026357                                  *");
-printf("\n* Programa PEJ-33 - Um clube de matemática quer estudar a famosa sequência de Fibonacci *");
-printf("\n* O programa deve pedir uma valor n e mostrar os primeiros termos da sequência.         *");
+printf("\n* Programa PEJ-35 - Números de Fibonacci                                                *");
 printf("\n*****************************************************************************************\n\n");
 
 int n, i;
@@ -22,12 +21,12 @@ scanf("%d", &n);
 printf("Sequencia de Fibonacci:\n");
 
 for (i = 1; i <= n; i++) {
-        printf("%d ", a);
+    printf("%d ", a);
 
-        proximo = a + b;
-        a = b;
-        b = proximo;
-    }
+    proximo = a + b;
+    a = b;
+    b = proximo;
+}
 
     return 0;
 

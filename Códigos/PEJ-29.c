@@ -8,8 +8,7 @@ setlocale(LC_ALL, "portuguese");
 	
 printf("\n*****************************************************************************************");
 printf("\n* Aluno: Paulo Eduardo Jesus de Carvalho - RA: 0026357                                  *");
-printf("\n* Programa PEJ-29 - Um jogo educativo precisa mostrar apenas os números pares para      *");
-printf("\n* ensinar matemática básica. O programa deve exibir todos os números pares entre 0 e 50 *");
+printf("\n* Programa PEJ-29 - Números pares de 0 a 50                                             *");
 printf("\n*****************************************************************************************\n\n");
 
 int i;

@@ -8,8 +8,7 @@ setlocale(LC_ALL, "portuguese");
 	
 printf("\n****************************************************************************************");
 printf("\n* Aluno: Paulo Eduardo Jesus de Carvalho - RA: 0026357                                 *");
-printf("\n* Programa PEJ-32 - Um professor quer demonstrar o conceito de potência ao quadrado    *");
-printf("\n* para a turma. O programa deve mostrar o quadrado de cada número de 1 até 10.         *");
+printf("\n* Programa PEJ-32 - Quadrado dos números de 1 a 10                                     *");
 printf("\n****************************************************************************************\n\n");
 
 int i;

@@ -8,9 +8,7 @@ setlocale(LC_ALL, "portuguese");
 	
 printf("\n****************************************************************************************");
 printf("\n* Aluno: Paulo Eduardo Jesus de Carvalho - RA: 0026357                                 *");
-printf("\n* Programa PEJ-28 - uma loja deseja calcular rapidamente a soma de uma sequência de    *");
-printf("\n* números para um relatório simples. o programa deve calcular a soma do números de 1 a *");
-printf("\n* 100 utilizando um laço for.                                                          *");
+printf("\n* Programa PEJ-28 - Soma dos 100 primeiros números naturais                            *");
 printf("\n****************************************************************************************\n\n");
 
 int i, soma=0;
